@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "I4olgZFL4XOM8Ja9SES4vSciVupJWrqDVpCnaPRCm50=",
+  "Source": "EmployeeLeaveManagementApi",
+  "BasePath": "_content/EmployeeLeaveManagementApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
